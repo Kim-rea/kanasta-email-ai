@@ -1,0 +1,10 @@
+.env
+*.log
+__pycache__/
+*.pyc
+*.pyo
+drafts/
+pending_feedback.json
+processed_ids.json
+knowledge_base/
+node_modules/
